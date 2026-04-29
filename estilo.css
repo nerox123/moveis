@@ -5,3 +5,7 @@ h1 {
 li {
    front-family: monosspace;
 }
+
+body{
+   width: 50%; margin: auto;
+}
